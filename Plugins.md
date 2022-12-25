@@ -5,7 +5,11 @@
 # E
 # F
 # G
+
 # H
+
+[H3xadecimal/HytPlugin](https://github.com/tumuidle/LiquidLoader-Hyt-Plugin)
+
 # I
 # J
 # K
